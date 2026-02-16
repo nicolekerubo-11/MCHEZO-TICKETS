@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SokaPass | Book Your Seat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">← Back to Matches</a>
+    </nav>
+
+    <main class="booking-container">
+        <section class="selection-area">
+            <h2>Select Your Ticket Tier</h2>
+
+
+            <div class="tier-card featured">
+                <div class="tier-info">
+                    <h3>VIP</h3>
+                    <p>Main Stand, Padded Seats, Gate 1</p>
+                </div>
+                <div class="tier-price">KES 1,000</div>
+                <button class="select-btn">Select</button>
+            </div>
+
+            
+            <div class="tier-card">
+                <div class="tier-info">
+                    <h3>Regular</h3>
+                    <p>Bleacher seating, Gate 4 & 5</p>
+                </div>
+                <div class="tier-price">KES 200</div>
+                <button class="select-btn">Select</button>
+            </div>
+        </section>
+
+        <aside class="checkout-sidebar">
+            <h3>Order Summary</h3>
+            <div class="summary-item">
+                <span>Total</span>
+                <span id="total-price">KES 0</span>
+            </div>
+            <input type="tel" placeholder="Mpesa number(07..)" class="mpesa-input">
+            <button class="pay-btn">Pay with M-Pesa</button>
+        </aside>
+    </main>
+</body>
+</html>

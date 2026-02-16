@@ -1,0 +1,332 @@
+/* Container for the grid */
+.match-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    padding: 40px 5%;
+}
+
+/* The Individual Card */
+.match-card {
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.match-info {
+    padding: 20px; /* This is the 'magic' fix for the swallowed look */
+    display: flex;
+    flex-direction: column;
+    gap: 5px; /* Adds space between LIVE and Nyayo Stadium */
+}
+
+.match-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.1);
+    border-color: #006600;
+}
+
+
+.match-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #f9f9f9;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.status-live {
+    background-color: #BB0101;
+    color: white; 
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-weight: bold;
+    width:fit-content;
+    text-transform: uppercase;
+}
+.status-upcoming {
+    color: white;
+    background: #555; /* Neutral grey for upcoming */
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    width: fit-content;
+    text-transform: uppercase;
+}
+
+.teams-display {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 30px 10px;
+    text-align: center;
+}
+
+.team img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.vs {
+    font-weight: 900;
+    color: #999;
+    font-style: italic;
+}
+
+.card-footer {
+    padding: 15px;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-buy {
+    background: #006600; /* Kenya Green */
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+
+.btn-buy:hover {
+    background: #004d00;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: #000; /* Black for a sleek, sporty look */
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: -1px;
+    color: #fff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: #ccc;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #006600; /* Kenya Green hover */
+}
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('../IMAGES/Football fans 2.jpg') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+.btn-primary {
+    background: #BB0101; 
+    padding: 12px 30px;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+}
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .nav-links {
+        display: none; 
+    }
+}
+.footer {
+    background: #111; /* Dark professional background */
+    color: #fff;
+    padding: 60px 5% 20px;
+    margin-top: 50px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-section h4 {
+    color: #006600; /* Kenya Green accent */
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.footer-section p, .footer-section ul li {
+    font-size: 0.85rem;
+    color: #bbb;
+    line-height: 1.6;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li a {
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    font-size: 0.8rem;
+    color: #777;
+}
+/* General style for all ticket cards */
+.tier-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 2px solid #eee;
+    transition: all 0.3s ease;
+}
+
+/* The "Glow" effect for the VIP card */
+.tier-card.featured {
+    border-color: #FFD700; /* Gold color */
+    background: linear-gradient(to right, #ffffff, #fffdf0);
+    position: relative;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.2);
+}
+
+/* Adding a "Recommended" badge to the VIP card */
+.tier-card.featured::after {
+    content: "MOST POPULAR";
+    position: absolute;
+    top: -10px;
+    right: 20px;
+    background: #FFD700;
+    color: #000;
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 2px 10px;
+    border-radius: 20px;
+}
+
+.tier-price {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #333;
+}
+
+.select-btn {
+    background: #000;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.select-btn:hover {
+    background: #006600; /* Kenya Green */
+}
+.checkout-sidebar {
+    background: #f4f4f4;
+    padding: 25px;
+    border-radius: 15px;
+    position: sticky;
+    top: 100px; /* Keeps it visible as you scroll */
+}
+
+.mpesa-input {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+/* Green border when user clicks to type their phone number */
+.mpesa-input:focus {
+    outline: none;
+    border-color: #006600; 
+}
+
+.pay-btn {
+    width: 100%;
+    background: #006600; /* M-Pesa/Kenya Green */
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
